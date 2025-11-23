@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliographie - Systèmes d'exploitation Linux</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.8;
+            background-color: #f5f5f5;
+            color: #333;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            font-size: 2em;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .bibliography {
+            list-style: none;
+            counter-reset: bibliography-counter;
+        }
+        
+        .bibliography li {
+            counter-increment: bibliography-counter;
+            margin-bottom: 20px;
+            padding-left: 45px;
+            position: relative;
+            text-align: justify;
+        }
+        
+        .bibliography li::before {
+            content: "[" counter(bibliography-counter) "]";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .bibliography a {
+            color: #2980b9;
+            text-decoration: none;
+            word-wrap: break-word;
+        }
+        
+        .bibliography a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Bibliographie</h1>
+        
+        <ol class="bibliography">
+            <li>
+                Cheballah, Y. (2023). <em>Initiation à Linux</em>. Université Mouloud Mammeri de Tizi-Ouzou. Récupéré le 7 septembre 2025, de <a href="https://dspace.ummto.dz/server/api/core/bitstreams/3fc0fd28-034e-44f1-b91c-a8682a227c74/content" target="_blank">https://dspace.ummto.dz/server/api/core/bitstreams/3fc0fd28-034e-44f1-b91c-a8682a227c74/content</a>
+            </li>
+            
+            <li>
+                Free Software Foundation. (2025). <em>Le système d'exploitation GNU et le mouvement du logiciel libre</em>. GNU. Récupéré le 7 septembre 2025, de <a href="https://www.gnu.org/" target="_blank">https://www.gnu.org/</a>
+            </li>
+            
+            <li>
+                GeeksforGeeks. (2025). <em>Is Linux Safe from Hackers?</em> Récupéré le 19 septembre 2025, de <a href="https://www.geeksforgeeks.org/blogs/is-linux-safe-from-hackers/" target="_blank">https://www.geeksforgeeks.org/blogs/is-linux-safe-from-hackers/</a>
+            </li>
+            
+            <li>
+                Herath, D., & St-Onge, D. (2022). <em>Fondements de la robotique</em>. Récupéré le 19 septembre 2025, de <a href="https://pressbooks.etsmtl.ca/fondementsrobotique/chapter/le-systeme-dexploitation-des-robots-ros12-paradigmes-de-programmation-et-deploiement/" target="_blank">https://pressbooks.etsmtl.ca/fondementsrobotique/chapter/le-systeme-dexploitation-des-robots-ros12-paradigmes-de-programmation-et-deploiement/</a>
+            </li>
+            
+            <li>
+                Hoffman, M., Nagle, F., & Zhou, Y. (2025). <em>The Value of Open Source Software</em>. Laboratory for Innovation Science at Harvard (LISH), Harvard Business School, and University of Toronto Rotman School. Récupéré de <a href="https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf" target="_blank">https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf</a>
+            </li>
+            
+            <li>
+                Jacky West. (2025). <em>IA dans le noyau Linux : enjeux, usages et besoin urgent d'une politique officielle</em>. Roboto. Récupéré le 7 septembre 2025, de <a href="https://www.roboto.fr/blog/ia-dans-le-noyau-linux-enjeux-usages-et-besoin-urgent-d-une-politique-officielle" target="_blank">https://www.roboto.fr/blog/ia-dans-le-noyau-linux-enjeux-usages-et-besoin-urgent-d-une-politique-officielle</a>
+            </li>
+            
+            <li>
+                Lajili, S., & Faker, N. (2018). <em>Linux concepts et pratique : Programmation shell avancés et gestion des fichiers</em>. Récupéré le 7 septembre 2025.
+            </li>
+            
+            <li>
+                Linux Professional Institute. (2024). <em>Évolution de Linux et systèmes d'exploitation populaires</em>. Consulté le 7 septembre 2025, sur <a href="https://learning.lpi.org/fr/learning-materials/010-160/1/1.1/1.1_01" target="_blank">https://learning.lpi.org/fr/learning-materials/010-160/1/1.1/1.1_01</a>
+            </li>
+            
+            <li>
+                Nagle, F. (2025). <em>Interview de Frank Nagle, économiste en chef de la Linux Foundation et professeur à la Harvard Business School</em>. Open Source Summit North America 2025. Récupéré de <a href="https://www.youtube.com/watch?v=BTP8WW5N01Y&t=42s" target="_blank">https://www.youtube.com/watch?v=BTP8WW5N01Y&t=42s</a>
+            </li>
+            
+            <li>
+                Smalley, I., & Susnjara, S. (2024). <em>Qu'est-ce qu'un système d'exploitation ?</em> IBM. Consulté le 7 septembre 2025, sur <a href="https://www.ibm.com/fr-fr/think/topics/operating-systems" target="_blank">https://www.ibm.com/fr-fr/think/topics/operating-systems</a>
+            </li>
+            
+            <li>
+                Zahaf, S. (2020-2021). <em>Système d'exploitation : Chapitre 5 – Système d'exploitation</em> [Support de cours, 1ère SE]. Récupéré le 19 septembre 2025, de <a href="https://drive.google.com/drive/folders/1kVxHFAWm6EBq-BINDhVXCuUVr7VBwlHT?fbclid=IwAR21iQVXjo1UXTpPpDQGCOIbcbLZE-rG2isOcHFbRg5KiYA-kMf7UUBqVgM" target="_blank">https://drive.google.com/drive/folders/1kVxHFAWm6EBq-BINDhVXCuUVr7VBwlHT</a>
+            </li>
+        </ol>
+        
+        <div class="footer">
+            <p>Bibliographie générée le 23 novembre 2025</p>
+        </div>
+    </div>
+</body>
+</html>
